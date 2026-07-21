@@ -1,17 +1,76 @@
-# 💫 About Me:
-Hi 👋, I'm a passionate self-taught Web Developer from India 🇮🇳<br>I love building modern, clean, and user-friendly websites.
 
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/antor.adhikary.504041) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/antorr__adhikari) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:adhikarianik149@gmail.com) 
+## 👋 About Me
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)  ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)  ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white)  ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white)  📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Antor-Adhikary1216&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Antor-Adhikary1216&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Antor-Adhikary1216&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+Hi, I'm **Antor Adhikary**, a passionate **Full-Stack Web Developer** from Kolkata, India.
+
+I enjoy building responsive, secure, and user-friendly web applications using modern frontend and backend technologies. I have hands-on experience creating REST APIs, authentication systems, protected routes, database-driven applications, and reusable UI components.
+
+* 🔭 Currently building full-stack web applications
+* 🌱 Learning advanced **Next.js, TypeScript, PostgreSQL, and Prisma**
+* 💻 Experienced with the **MERN Stack**
+* 🔐 Familiar with Firebase Authentication, JWT, and protected routes
+* 🚀 Experienced in deploying applications using Vercel and Render
+* 🎯 Looking for an entry-level developer role or internship
+* 📫 Email: **[antoradhikari1612@gmail.com](mailto:antoradhikari1612@gmail.com)**
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Antor-Adhikary1216&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🛠️ Skills and Technologies
+
+### Frontend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" alt="Frontend Skills" />
+</p>
+
+### Backend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Backend Skills" />
+</p>
+
+### Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,postgresql,prisma" alt="Database Skills" />
+</p>
+
+### Tools and Deployment
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,firebase,vercel,netlify" alt="Tools and Deployment Platforms" />
+</p>
+
+---
+
+## 💡 What I Can Build
+
+* Responsive websites and web applications
+* Full-stack MERN applications
+* RESTful APIs
+* Authentication and authorization systems
+* CRUD-based applications
+* Admin dashboards
+* Blog and portfolio websites
+* MongoDB and PostgreSQL database integrations
+* Mobile, tablet, and desktop-friendly interfaces
+
+---
+
+## 🤝 Connect With Me
+
+<p>
+  <a href="https://linkedin.com/in/antor-adhikary">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+  </a>
+
+  <a href="mailto:antoradhikari1612@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact_Me-red?style=for-the-badge&logo=gmail" alt="Gmail" />
+  </a>
+
+  <a href="https://github.com/Antor-Adhikary1216">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub" />
+  </a>
+</p>
+
